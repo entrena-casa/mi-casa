@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mi casa</title><meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; connect-src 'self' https://casa-nieve.caperuzocarlitos.workers.dev; base-uri 'none'; form-action 'self'"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#e8e8e7">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mi casa">
+<link rel="manifest" href="app.webmanifest"><link rel="icon" href="icono.png"><link rel="apple-touch-icon" href="icono.png"><link rel="stylesheet" href="estilo.css"></head>
+<body>
+<main id="puerta" hidden></main>
+<div id="app" hidden>
+  <div id="vista"><canvas id="lienzo" aria-label="Casa en 3D"></canvas><div id="marcas" data-vista="casa"></div><div id="tiempo" hidden></div><div id="ejemplo" hidden><span>Modo ejemplo</span><button type="button">Salir</button></div><nav id="pisos" aria-label="Planta"></nav></div>
+  <aside id="panel"><button id="asa" type="button" aria-label="Abrir o cerrar el panel"></button><div id="modos" role="group" aria-label="Modo de la casa"></div><div id="hoja"></div><nav id="tabs" aria-label="Secciones"></nav></aside>
+</div>
+<div id="aviso" role="status"></div>
+<script type="module" src="app.js"></script></body></html>
