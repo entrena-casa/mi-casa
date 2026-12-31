@@ -11,7 +11,7 @@ ul{list-style:none;padding:0}h2{font-size:1.4rem;font-weight:650;line-height:1.1
 .marca{position:absolute;left:0;top:0;pointer-events:auto;display:flex;align-items:center;gap:6px;white-space:nowrap;padding:5px 10px;border-radius:99px;background:var(--papel);box-shadow:0 1px 5px #2624222e;font-size:.82rem;font-weight:550}
 .marca::after{content:"";position:absolute;inset:-7px}
 .marca b{font-weight:700;font-variant-numeric:tabular-nums}.marca i,.rad i{flex:none;width:9px;height:9px;border-radius:50%;border:2px solid #9b958c}
-[data-tipo=apagado]>i{background:#5d5a56;border-color:#5d5a56}[data-tipo=encendido]>i{background:#e9a23b;border-color:#e9a23b}[data-tipo=calentando]>i{background:#e2502b;border-color:#e2502b}[data-tipo=fallo]>i{border-color:#8a2f24;background:#8a2f24}
+[data-tipo=apagado]>i{background:#5d5a56;border-color:#5d5a56}[data-tipo=encendido]>i{background:#4f9a5b;border-color:#4f9a5b}[data-tipo=calentando]>i{background:#e2502b;border-color:#e2502b}[data-tipo=fallo]>i{border-color:#8a2f24;background:#8a2f24}
 #marcas[data-vista=casa] .marca span{display:none}#marcas[data-vista=casa] .marca:not(:has(b)){padding:6px}
 .marca.sel{background:var(--tinta);color:var(--papel)}.marca.sel span{display:inline!important}
 #pisos{position:absolute;right:max(12px,env(safe-area-inset-right));top:max(12px,env(safe-area-inset-top));display:grid;background:var(--papel);border-radius:14px;padding:4px;box-shadow:0 1px 5px #2624221f}
@@ -105,3 +105,9 @@ summary strong,summary small{display:block}.plegar{display:block;padding:6px 14p
 .qr{width:min(100%,280px);justify-self:center;border-radius:12px;image-rendering:pixelated;background:#fff}
 
 a.boton { display: grid; place-items: center; text-decoration: none; }
+.igualar { display: grid; gap: .4rem; }
+.igualar p { margin: 0; }
+
+/* ---------- nos vamos y volvemos ---------- */
+.quedan{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.quedan .mini{padding:0 4px;min-height:44px;white-space:nowrap}
+#fuera input[type=datetime-local],.tarjeta .desglose input[type=datetime-local]{width:100%;margin:8px 0}.tarjeta .desglose .boton{width:100%}
